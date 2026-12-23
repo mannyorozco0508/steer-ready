@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mannyorozco0508.github.io/steer-ready/sitemap.xml

@@ -1,13 +1,331 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Steer Ready: permit practice test in English and Spanish</title>
-<meta name="description" content="Unofficial study app, not affiliated with any state&#x27;s motor vehicle agency."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}body{margin:0;background:#F4F6FA;color:#0E1B3D;font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
-a{color:#15803D}header{background:#0E1B3D;color:#fff;padding:18px max(5vw,16px)}header .in{max-width:880px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
-.brand{display:flex;gap:10px;align-items:center;color:#fff;text-decoration:none;font:700 20px "Space Grotesk",Inter,sans-serif}nav{display:flex;flex-wrap:wrap;gap:6px 18px}nav a{color:#C9D2EA;text-decoration:none;font-weight:600;font-size:15px}nav a[aria-current]{color:#fff}
-main{max-width:880px;margin:0 auto;padding:40px max(5vw,16px) 56px}h1,h2{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.1}h1{font-size:clamp(32px,6vw,48px);margin:0 0 12px}h2{font-size:28px}h3{margin-top:28px}
-.card{background:#fff;border:1px solid #DDE2EE;border-radius:16px;padding:22px 24px;margin:18px 0}.lead{font-size:19px;color:#4B5675;max-width:60ch}
-.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:14px;padding:0;list-style:none}.feat li{background:#fff;border:1px solid #DDE2EE;border-radius:14px;padding:14px 16px}
-footer{border-top:1px solid #DDE2EE;padding:22px max(5vw,16px);color:#4B5675;font-size:14px}footer .in{max-width:880px;margin:0 auto}</style></head>
-<body><header><div class="in"><a class="brand" href=""><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#13224B"/><circle cx="20" cy="20" r="13" fill="none" stroke="#fff" stroke-width="3.5"/><path d="M7 20h8M25 20h8M20 25v8" stroke="#fff" stroke-width="3.5"/><circle cx="20" cy="20" r="6.5" fill="#22C55E"/><path d="M16.8 20l2.2 2.2 4.2-4.4" fill="none" stroke="#fff" stroke-width="2"/></svg>Steer Ready</a><nav><a href="" aria-current="page">Home</a><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="es/" lang="es">Español</a></nav></div></header>
-<main><h1>Get permit-test ready, in English or Spanish</h1><p class="lead">Steer Ready is a driver permit practice app for iPhone and Android. Original practice questions in each state's real test format, every answer explained, and it works fully offline. No ads, no account.</p>
-<ul class="feat"><li><b>7 states</b><br>Arizona, California, Florida, New York, Pennsylvania, Texas and Washington</li><li><b>EN / ES on every question</b><br>Flip any question to Spanish or English with one tap</li><li><b>Every answer explained</b><br>With the part of the driver manual to review</li><li><b>Road signs</b><br>A free signs quiz, a sign gallery and flashcards</li><li><b>Know when you're ready</b><br>Readiness score, daily goal, streak and test-date countdown</li><li><b>Pay once</b><br>One free full practice test. One purchase unlocks everything, every state. No subscription.</li></ul>
-<p>Coming soon to the App Store and Google Play.</p></main><footer><div class="in">Unofficial study app, not affiliated with any state's motor vehicle agency.<br>© 2026 Rattle Golf LLC</div></footer></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steer Ready: Permit Practice Test in English and Spanish</title>
+<meta name="description" content="Practice for your driver permit test in English or Spanish. Real state test formats, explained answers, road signs practice and a readiness score. Works offline. Free download, $9.99 one-time unlock, no subscription.">
+<meta name="theme-color" content="#031A43">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://mannyorozco0508.github.io/steer-ready/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Steer Ready">
+<meta property="og:title" content="Steer Ready: Permit Practice Test in English and Spanish">
+<meta property="og:description" content="Practice for your driver permit test in English or Spanish, in your state's real test format. Works offline. $9.99 one-time unlock, no subscription.">
+<meta property="og:url" content="https://mannyorozco0508.github.io/steer-ready/">
+<meta property="og:image" content="https://mannyorozco0508.github.io/steer-ready/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Steer Ready app screens with the headline: Pass your permit test in English or Spanish.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Steer Ready: Permit Practice Test in English and Spanish">
+<meta name="twitter:description" content="Practice for your driver permit test in English or Spanish, in your state's real test format. Works offline. $9.99 one-time unlock, no subscription.">
+<meta name="twitter:image" content="https://mannyorozco0508.github.io/steer-ready/assets/og-image.png">
+<link rel="preload" href="assets/manrope.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/inter.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/home.webp" as="image" type="image/webp">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Steer Ready",
+  "operatingSystem": "iOS, Android",
+  "applicationCategory": "EducationalApplication",
+  "inLanguage": ["en", "es"],
+  "description": "Unofficial driver permit practice app in English and Spanish, with each state's real test format. Works offline, no ads, no account.",
+  "image": "https://mannyorozco0508.github.io/steer-ready/assets/icon.png",
+  "installUrl": ["https://apps.apple.com/us/app/steer-ready/id6845884245", "https://play.google.com/store/apps/details?id=com.rattlegolf.steerready"],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "publisher": { "@type": "Organization", "name": "Rattle Golf LLC" }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="Steer Ready home"><img src="assets/icon-192.png" width="36" height="36" alt="">Steer Ready</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="#bilingual">English / Español</a>
+      <a href="#features">Features</a>
+      <a href="#states">States</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-primary" href="#download">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow light">Permit practice test for iPhone and Android</span>
+      <h1 id="hero-title">Pass your permit test <span class="accent">in English or Spanish.</span></h1>
+      <p class="lead">Steer Ready is driver permit practice in English and Spanish for all 50 states. Practice tests use your state's real test format, every answer is explained, and you can flip any question between languages with one tap.</p>
+      <div class="stores ">
+      <a class="store" href="https://apps.apple.com/us/app/steer-ready/id6845884245" aria-label="Download Steer Ready on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.78c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.9-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.39.81 1.4-.02 2.29-1.27 3.14-2.53.99-1.45 1.4-2.85 1.42-2.92-.03-.01-2.72-1.04-2.74-4.12zM13.8 5.2c.72-.87 1.2-2.08 1.07-3.28-1.03.04-2.28.69-3.02 1.55-.66.77-1.24 2-1.09 3.18 1.15.09 2.32-.58 3.04-1.45z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.rattlegolf.steerready" aria-label="Get Steer Ready on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D2FF" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1z"/><path fill="#FFCE00" d="M16.1 15.6l-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1 .6 1 1.5 0 2.1l-3.8 2.1z"/><path fill="#FF3A44" d="M16.2 15.5L13 12.3l-9.4 9.4c.3.4.9.4 1.6 0l11-6.2"/><path fill="#00E676" d="M16.2 8.4l-11-6.2c-.7-.4-1.3-.3-1.6 0L13 12.3l3.2-3.9z"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a>
+    </div>
+      <p class="hero-note">Free download. One full practice test and the road signs quiz are free.</p>
+      <ul class="chips">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Works 100% offline</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No account</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No ads</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No subscription</li>
+      </ul>
+    </div>
+    <div class="hero-visual">
+      <div class="float f1" aria-hidden="true"><span class="lang-pill"><span class="on">EN</span><span>ES</span></span><span>One tap to switch<small>Question, answers, explanation</small></span></div>
+      <div class="phone"><img src="assets/home.webp" srcset="assets/home-sm.webp 390w, assets/home.webp 600w" sizes="(max-width:560px) 78vw, 300px" width="600" height="1190" alt="Steer Ready home screen showing an 88% readiness score, a 5-day streak, a daily goal and the free full practice test." fetchpriority="high"></div>
+      <div class="float f2" aria-hidden="true"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span>Ready to take the real test<small>Readiness score from your results</small></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="strip" aria-label="Highlights">
+  <ul class="container">
+    <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13"/></svg></span><span>Real state formats<small>Your state's question count and passing score</small></span></li>
+    <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span>English and Spanish<small>Switch any question with one tap</small></span></li>
+    <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg></span><span>100% offline<small>Study anywhere, even without signal</small></span></li>
+    <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><span>Private by design<small>No account and no personal data collected</small></span></li>
+  </ul>
+</section>
+
+<section class="section" id="bilingual" aria-labelledby="bi-title">
+  <div class="container bi-grid">
+    <div class="bi-copy">
+      <span class="eyebrow">Signature feature</span>
+      <h2 id="bi-title">Stuck on a word? Flip it to Spanish.</h2>
+      <p class="lead">Many practice apps are English only. In Steer Ready, every question has an EN / ES toggle. Switch the question, the answers and the explanation to Spanish or back to English, right in the middle of a test.</p>
+      <div class="bi-controls">
+        <div class="seg" role="group" aria-label="Preview language">
+          <button type="button" data-lang="both" aria-pressed="true">Side by side</button>
+          <button type="button" data-lang="en" aria-pressed="false" lang="en">English</button>
+          <button type="button" data-lang="es" aria-pressed="false" lang="es">Español</button>
+        </div>
+      </div>
+      <div class="bi-controls" style="margin-top:12px">
+        <span class="bi-screen" id="bi-screen-label">Showing: practice question</span>
+        <div class="seg" role="group" aria-label="Preview screen">
+          <button type="button" data-screen="q" aria-pressed="true">Question</button>
+          <button type="button" data-screen="expl" aria-pressed="false">Explanation</button>
+          <button type="button" data-screen="flash" aria-pressed="false">Flashcards</button>
+          <button type="button" data-screen="home" aria-pressed="false">Home</button>
+        </div>
+      </div>
+      <ul class="bi-points">
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Same question, either language</b><span>Learn the rule in the language you understand best.</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Explanations switch too</b><span>The reason behind the answer is translated, not just the question.</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Great for families</b><span>Parents can help in Spanish while the teen studies in English.</span></div></li>
+      </ul>
+    </div>
+    <div class="bi-stage" id="bi-stage" data-lang="both">
+      <figure class="bi-card" data-l="en" style="margin:0">
+        <span class="tag"><i></i>English</span>
+        <div class="phone sm"><img id="bi-img-en" src="assets/q-en.webp" srcset="assets/q-en-sm.webp 390w, assets/q-en.webp 600w" sizes="(max-width:560px) 44vw, 262px" width="600" height="1190" alt="Steer Ready practice question in English" loading="lazy"></div>
+      </figure>
+      <figure class="bi-card" data-l="es" style="margin:0">
+        <span class="tag" lang="es"><i></i>Español</span>
+        <div class="phone sm"><img id="bi-img-es" src="assets/q-es.webp" srcset="assets/q-es-sm.webp 390w, assets/q-es.webp 600w" sizes="(max-width:560px) 44vw, 262px" width="600" height="1190" alt="La misma pregunta de práctica de Steer Ready en español" loading="lazy"></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="features" aria-labelledby="feat-title">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Why students pick Steer Ready</span>
+      <h2 id="feat-title">Everything you need to walk in ready</h2>
+      <p>Built around how the real permit test works, with clear feedback so you know exactly what to review next.</p>
+    </div>
+    <div class="feat-grid">
+      <article class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6l1 3h3v13H5V7h3z"/><path d="M9 13l2 2 4-4"/></svg></div><h3>Real state test formats</h3><p>Each practice test uses your state's question count and passing score, so practice feels like test day.</p></article>
+      <article class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Explanations that cite the manual</h3><p>See why an answer is right or wrong, plus the driver manual section to review.</p></article>
+      <article class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 12l9 5 9-5M3 16l9 5 9-5"/></svg></div><h3>Road signs flashcards and quiz</h3><p>Learn signs one card at a time, look them up in the sign reference, then test yourself with the free signs quiz.</p></article>
+      <article class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></div><h3>Weak-topic practice</h3><p>The app finds the topics you miss most and builds practice around them, with a mistakes review.</p></article>
+      <article class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a9 9 0 1 1 9-9"/><path d="M12 12l5-4"/></svg></div><h3>Readiness score</h3><p>One number tells you if you are ready for the real test, based on recent scores and topic coverage.</p></article>
+      <article class="feat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 3-2M19 13a10 10 0 0 0-5-2.8M2 9.5a15 15 0 0 1 5-3M22 9.5a15 15 0 0 0-9-3.4"/><path d="M12 20h.01"/></svg></div><h3>Offline, private, ad-free</h3><p>Works with no internet. No account, no ads, and no personal data collected. Never cut off in the middle of a test.</p></article>
+    </div>
+
+    <div class="showcase">
+      <div class="show"><div class="phone sm"><img src="assets/expl.webp" srcset="assets/expl-sm.webp 390w, assets/expl.webp 600w" sizes="(max-width:560px) 78vw, 300px" width="600" height="1190" alt="Explanation screen showing the correct and incorrect answers and a source line naming the driver manual section." loading="lazy"></div><h3>Learn from every miss</h3><p>Right and wrong answers are marked clearly, with the reason and the manual section.</p></div>
+      <div class="show"><div class="phone sm"><img src="assets/flash.webp" srcset="assets/flash-sm.webp 390w, assets/flash.webp 600w" sizes="(max-width:560px) 78vw, 300px" width="600" height="1190" alt="Road signs flashcard asking what a sign means, with Again and Got it buttons." loading="lazy"></div><h3>Master the road signs</h3><p>Flashcards with spaced review help signs stick before test day.</p></div>
+      <div class="show"><div class="phone sm"><img src="assets/weak.webp" srcset="assets/weak-sm.webp 390w, assets/weak.webp 600w" sizes="(max-width:560px) 78vw, 300px" width="600" height="1190" alt="Progress screen with accuracy by topic, highlighting weaker topics like emergencies and hazards." loading="lazy"></div><h3>See your weak topics</h3><p>Accuracy by topic shows where to focus, and your test history tracks progress.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="states" aria-labelledby="states-title">
+  <div class="container states-grid">
+    <div>
+      <span class="eyebrow">Your state's real format</span>
+      <h2 id="states-title">Practice the test you will actually take</h2>
+      <p class="lead">Every state sets its own number of questions and passing score. Pick your state in the app and your practice tests follow that format. Try a few states here:</p>
+      <div class="state-panel" style="margin-top:28px">
+        <div class="seg tabs" role="tablist" aria-label="Choose a state" id="state-tabs">
+          <button type="button" role="tab" data-state="AZ" aria-selected="true">Arizona</button>
+          <button type="button" role="tab" data-state="WA" aria-selected="false">Washington</button>
+          <button type="button" role="tab" data-state="CA" aria-selected="false">California</button>
+          <button type="button" role="tab" data-state="TX" aria-selected="false">Texas</button>
+          <button type="button" role="tab" data-state="FL" aria-selected="false">Florida</button>
+          <button type="button" role="tab" data-state="NY" aria-selected="false">New York</button>
+        </div>
+        <div role="tabpanel" aria-live="polite" id="state-panel">
+          <div class="state-name" id="state-name">Arizona</div>
+          <p class="state-sub">Permit knowledge test format used in Steer Ready</p>
+          <div class="meters">
+            <div class="meter"><b id="state-q">30</b><span>questions</span></div>
+            <div class="meter pass"><b id="state-pass">24</b><span>correct to pass</span></div>
+            <div class="meter"><b id="state-pct">80%</b><span>passing score</span></div>
+          </div>
+          <div class="bar" aria-hidden="true"><i id="state-bar" style="width:80%"></i></div>
+          <div class="bar-legend"><span>0</span><span>Pass line: <b id="state-line">24 of 30</b></span><span id="state-max">30</span></div>
+        </div>
+        <p class="state-foot">All 50 states are included. Formats shown are the ones used in the app. Always confirm current rules with your state's official driver manual.</p>
+      </div>
+    </div>
+    <div class="phone-wrap" style="display:flex; justify-content:center">
+      <div class="phone"><img src="assets/states.webp" srcset="assets/states-sm.webp 390w, assets/states.webp 600w" sizes="(max-width:560px) 78vw, 300px" width="600" height="1190" alt="Steer Ready state picker listing Arizona, Washington, California, Texas, Florida and New York with each state's question count and passing score." loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="pricing" aria-labelledby="price-title">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Simple pricing</span>
+      <h2 id="price-title">Pay once. No weekly subscription.</h2>
+      <p>Start free, and unlock everything with a single purchase if you want more practice.</p>
+    </div>
+    <div class="price-grid">
+      <article class="plan">
+        <span class="label">Free download</span>
+        <h3>Try it free</h3>
+        <div class="amount">$0</div>
+        <p class="sub">No account needed to start.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>1 full practice test in your state's real format</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Complete road signs quiz</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>English / Spanish toggle on every question</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Works offline, no ads</span></li>
+        </ul>
+        <div class="stores on-light">
+      <a class="store" href="https://apps.apple.com/us/app/steer-ready/id6845884245" aria-label="Download Steer Ready on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.78c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.9-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.39.81 1.4-.02 2.29-1.27 3.14-2.53.99-1.45 1.4-2.85 1.42-2.92-.03-.01-2.72-1.04-2.74-4.12zM13.8 5.2c.72-.87 1.2-2.08 1.07-3.28-1.03.04-2.28.69-3.02 1.55-.66.77-1.24 2-1.09 3.18 1.15.09 2.32-.58 3.04-1.45z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.rattlegolf.steerready" aria-label="Get Steer Ready on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D2FF" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1z"/><path fill="#FFCE00" d="M16.1 15.6l-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1 .6 1 1.5 0 2.1l-3.8 2.1z"/><path fill="#FF3A44" d="M16.2 15.5L13 12.3l-9.4 9.4c.3.4.9.4 1.6 0l11-6.2"/><path fill="#00E676" d="M16.2 8.4l-11-6.2c-.7-.4-1.3-.3-1.6 0L13 12.3l3.2-3.9z"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a>
+    </div>
+      </article>
+      <article class="plan best">
+        <span class="ribbon">One-time purchase</span>
+        <span class="label">One payment, yours to keep</span>
+        <h3>Unlock Full Access</h3>
+        <div class="amount">$9.99 <small>one-time</small></div>
+        <p class="sub">No subscription. Nothing renews.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Unlimited full-length practice tests in every state</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Thousands of original practice questions</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Explanations with manual references on every answer</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Weak-topic review, mistakes bank and hardest questions</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Exam Day Mode and Daily Study Plan</span></li>
+        </ul>
+        <div class="stores ">
+      <a class="store" href="https://apps.apple.com/us/app/steer-ready/id6845884245" aria-label="Download Steer Ready on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.78c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.9-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.39.81 1.4-.02 2.29-1.27 3.14-2.53.99-1.45 1.4-2.85 1.42-2.92-.03-.01-2.72-1.04-2.74-4.12zM13.8 5.2c.72-.87 1.2-2.08 1.07-3.28-1.03.04-2.28.69-3.02 1.55-.66.77-1.24 2-1.09 3.18 1.15.09 2.32-.58 3.04-1.45z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.rattlegolf.steerready" aria-label="Get Steer Ready on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D2FF" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1z"/><path fill="#FFCE00" d="M16.1 15.6l-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1 .6 1 1.5 0 2.1l-3.8 2.1z"/><path fill="#FF3A44" d="M16.2 15.5L13 12.3l-9.4 9.4c.3.4.9.4 1.6 0l11-6.2"/><path fill="#00E676" d="M16.2 8.4l-11-6.2c-.7-.4-1.3-.3-1.6 0L13 12.3l3.2-3.9z"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a>
+    </div>
+      </article>
+    </div>
+
+    <div class="compare">
+      <table>
+        <caption class="skip" style="position:static; left:auto; padding:0; background:none">Steer Ready compared with typical weekly subscription permit test apps</caption>
+        <thead><tr><th scope="col">Compare</th><th scope="col" class="us">Steer Ready</th><th scope="col">Typical weekly subscription apps</th></tr></thead>
+        <tbody>
+          <tr><td>Payment</td><td class="us yes">$9.99 once</td><td class="no">Billed every week</td></tr>
+          <tr><td>English and Spanish</td><td class="us yes">Yes, toggle per question</td><td>Often English only</td></tr>
+          <tr><td>Ads</td><td class="us yes">None</td><td class="no">Often included</td></tr>
+          <tr><td>Account required</td><td class="us yes">No</td><td>Sometimes</td></tr>
+          <tr><td>Works offline</td><td class="us yes">Yes</td><td>Varies</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="price-note">Price shown is the US price. Your app store shows the final price in your local currency. Purchases are handled by Apple or Google.</p>
+  </div>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="narrow">
+    <div class="section-head center">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faq-title">Questions, answered</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Does Steer Ready work offline?</summary><p>Yes. Questions, explanations and road signs are stored on your phone, so you can study anywhere. An internet connection is only used to buy or restore the unlock.</p></details>
+      <details><summary>Is it really available in Spanish?</summary><p>Yes. Tap the EN / ES toggle on any question to switch that question, its answers and its explanation between English and Spanish. You can switch back at any time.</p></details>
+      <details><summary>Is the $9.99 unlock a subscription?</summary><p>No. It is a single one-time purchase. Nothing renews and there are no weekly charges. You can restore it later on the same Apple ID or Google account.</p></details>
+      <details><summary>What is free?</summary><p>The download is free and includes 1 full practice test in your state's real format plus the complete road signs quiz, with the English / Spanish toggle.</p></details>
+      <details><summary>Which states are included?</summary><p>All 50 states. Choose your state in the app, and your practice tests use that state's question count and passing score. You can change states at any time, and progress is kept for each state.</p></details>
+      <details><summary>Is it private and safe for teens?</summary><p>Yes. There is no account, no ads, no tracking and no analytics. Your progress stays on your phone and we do not collect personal data. See the <a href="privacy/">Privacy Policy</a>.</p></details>
+      <details><summary>I think a question is wrong. What can I do?</summary><p>Tap "Report a problem" under the explanation, or email <a href="mailto:rattlegolf@gmail.com">rattlegolf@gmail.com</a> with the state and the question.</p></details>
+      <details><summary>Is this the official test?</summary><p>No. Unofficial study app. Not affiliated with any state DMV, MVD, DOL, or government agency. All practice questions are original and are not the questions on the real test. Always study your state's official driver manual.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="download" aria-labelledby="cta-title">
+  <div class="container">
+    <div class="cta-box">
+      <div>
+        <h2 id="cta-title">Get permit-test ready today</h2>
+        <p>Download free, take a full practice test in your state's format, and see your readiness score.</p>
+        <div class="stores ">
+      <a class="store" href="https://apps.apple.com/us/app/steer-ready/id6845884245" aria-label="Download Steer Ready on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.78c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.9-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.89 2.65 3.24 2.6 1.3-.05 1.79-.84 3.36-.84 1.57 0 2.01.84 3.39.81 1.4-.02 2.29-1.27 3.14-2.53.99-1.45 1.4-2.85 1.42-2.92-.03-.01-2.72-1.04-2.74-4.12zM13.8 5.2c.72-.87 1.2-2.08 1.07-3.28-1.03.04-2.28.69-3.02 1.55-.66.77-1.24 2-1.09 3.18 1.15.09 2.32-.58 3.04-1.45z"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.rattlegolf.steerready" aria-label="Get Steer Ready on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D2FF" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1z"/><path fill="#FFCE00" d="M16.1 15.6l-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1 .6 1 1.5 0 2.1l-3.8 2.1z"/><path fill="#FF3A44" d="M16.2 15.5L13 12.3l-9.4 9.4c.3.4.9.4 1.6 0l11-6.2"/><path fill="#00E676" d="M16.2 8.4l-11-6.2c-.7-.4-1.3-.3-1.6 0L13 12.3l3.2-3.9z"/></svg><span><small>GET IT ON</small><b>Google Play</b></span></a>
+    </div>
+      </div>
+      <div class="cta-icon"><img src="assets/icon-192.png" width="190" height="190" alt="Steer Ready app icon: a white steering wheel with a green check on navy" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top"><img src="assets/icon-192.png" width="36" height="36" alt="">Steer Ready</a>
+        <p>Driver permit practice in English and Spanish, in your state's real test format. Works offline, no ads, no account.</p>
+      </div>
+      <div>
+        <h4>Download</h4>
+        <ul class="foot-links">
+          <li><a href="https://apps.apple.com/us/app/steer-ready/id6845884245">App Store</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=com.rattlegolf.steerready">Google Play</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul class="foot-links">
+          <li><a href="support/">Support</a></li>
+          <li><a href="privacy/">Privacy Policy</a></li>
+          <li><a href="es/support/" lang="es">Soporte en español</a></li>
+          <li><a href="mailto:rattlegolf@gmail.com">rattlegolf@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">Unofficial study app. Not affiliated with any state DMV, MVD, DOL, or government agency.</p>
+    <div class="foot-bottom"><span>&copy; 2026 Rattle Golf LLC</span><span>Questions are original practice questions, not real test questions.</span></div>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
